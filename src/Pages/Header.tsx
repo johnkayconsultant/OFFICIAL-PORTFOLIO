@@ -30,7 +30,7 @@ const Header = () => {
     <motion.nav 
         initial={{y:-100}}
         animate={{y:0}}
-        transition={{delay:0.1}}
+        transition={{delay:0.01}}
         className="fixed top-0 left-0 right-0 z-50 bg-amber-100 border-b py-2">
             
                 <div  className='flex items-center  bg-amber-100 justify-between gap-5 h-15 md:h-17 px-4 md:px-10 lg:px-20'>
