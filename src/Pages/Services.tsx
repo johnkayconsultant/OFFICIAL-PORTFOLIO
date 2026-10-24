@@ -42,8 +42,9 @@ import { Code2, MonitorSmartphone, ShoppingCart, LayoutTemplate, Wrench, UserRou
 
 const Services = () => {
   return (   
-        <section className="mx-auto max-w-7xl px-5 py-16 md:px-10 lg:px-20">
-          <p className="font-semibold text-blue-600 text-center">
+        <section id="services" className="mx-auto max-w-7xl px-5 py-20 md:px-10 lg:px-20">
+          <div className="py-16">
+            <p className="font-semibold text-blue-600 text-center text-2xl">
             MY SERVICES
           </p>
 
@@ -78,6 +79,7 @@ const Services = () => {
                 </div>
               );
             })}
+          </div>
           </div>
         </section>
   );

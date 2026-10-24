@@ -1,4 +1,4 @@
-import React from 'react'
+
 import website_logo from "@/assets/website_logo.png";
 
 
@@ -6,10 +6,11 @@ const Footer = () => {
 
     const footerLink={
      Quicklink:[
-      {label:"Home", href:"/Home"},
-      {label:"About", href:"/About"},
-      {label:"Service", href:"/Service"},
-      {label:"Contact", href:"/Contact"},
+      {label:"Home", href:"#home"},
+      {label:"About", href:"#about"},
+      {label:"Service", href:"#service"},      
+      {label:"Skills", href:"#skill"},
+      {label:"Contact", href:"#contact"},
     ],
 
     Myexpert:[       

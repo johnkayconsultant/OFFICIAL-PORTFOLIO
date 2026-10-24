@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import Hero from "@/assets/Hero.png";
 import {motion} from "framer-motion"
 import { Button } from '../components/ui/button';
@@ -22,8 +22,8 @@ const HeroSection = () => {
             return ()=> clearInterval(timer)
     }, []);
   return (
-    <section id="home"className='py-15'>
-        <div className="px-4 md:px-10 lg:px-20 bg-linear-to-r from-[#fffbf0] to-white">
+    <section id="home"className='py-20 px-4 md:px-10 lg:px-20 bg-linear-to-r from-[#fffbf0] to-white'>
+        <div className=" ">
                 <div className='flex items-center flex-col md:flex-row gap-10'>
                     {/* LEFT SIDE */}
                         <div className='w-full md:1/2'>
@@ -61,7 +61,7 @@ const HeroSection = () => {
 
 
                                 <div>
-                                    <Link to="/Contact">
+                                    <Link to="#contact">
                                     
                                     <Button variant="ghost" className="bg-blue-500 text-white p-5 rounded-xl text-xl font-extrabold">
                                         HIRE ME

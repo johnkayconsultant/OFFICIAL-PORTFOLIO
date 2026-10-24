@@ -116,7 +116,7 @@ const About = () => {
   return (
     <section
       id="about"
-      className="scroll-mt-24 bg-gray-50"
+      className="bg-gray-50 py-20" 
     >
       <div className="px-5 py-16 md:px-10 lg:px-20">
 

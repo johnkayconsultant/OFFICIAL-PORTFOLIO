@@ -4,17 +4,19 @@ import HeroSection from "./Pages/HeroSection";
 import Services from "./Pages/Services";
 import Contact from "./Pages/Contact";
 import Footer from "./Pages/Footer";
+import Skill from "./Pages/Skill";
 
 
 function App() {
   return (
-    <div className="min-h-screen bg-[#ffffff]">
+    <div className="min-h-screen bg-white text-slate-900 dark:bg-slate-950 dark:text-white">
        <Header/>
       <main>  
       <HeroSection/>
       <About/>
       <Services/>
       <Contact/>
+      <Skill/>
     </main>
     <Footer/>
     </div>
