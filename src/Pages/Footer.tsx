@@ -8,7 +8,7 @@ const Footer = () => {
      Quicklink:[
       {label:"Home", href:"#home"},
       {label:"About", href:"#about"},
-      {label:"Service", href:"#service"},      
+      {label:"Services", href:"#services"},      
       {label:"Skills", href:"#skill"},
       {label:"Contact", href:"#contact"},
     ],

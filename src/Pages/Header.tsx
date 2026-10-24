@@ -1,8 +1,8 @@
-import { useEffect } from 'react'
+// import { useEffect } from 'react'
 import {motion} from "framer-motion";
 import { useState } from 'react';
 import website_logo from "@/assets/website_logo.png";
-import { useLocation} from "react-router-dom";
+// import { useLocation} from "react-router-dom";
 import { Button } from '../components/ui/button';
 import {Menu, X} from "lucide-react";
 // import ThemeToggle from './ThemeToggle';
@@ -10,12 +10,12 @@ import {Menu, X} from "lucide-react";
 
 const Header = () => {
     const [isMenuOpen, setIsMenuOpen]= useState(false);
-    const location = useLocation();
+    // const location = useLocation();
 
      // Close the mobile menu when the route changes
-  useEffect(() => {
-    setIsMenuOpen(false);
-  }, [location.pathname]);
+//   useEffect(() => {
+//     setIsMenuOpen(false);
+//   }, [location.pathname]);
 
     const navItems=[
         {label:"Home", href:"#home"},

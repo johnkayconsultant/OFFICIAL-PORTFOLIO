@@ -2,7 +2,7 @@ import  { useState } from 'react'
 import { Mail,Phone,MapPinned,SendHorizontal } from 'lucide-react';
 import { Input } from '../components/ui/input';
 import { Button } from '../components/ui/button';
-import {toast} from "sonner"
+import {toast} from "sonner";
 
 
 const contactInfo=[
@@ -45,11 +45,11 @@ const  validateForm=()=>{
             }
 
                     /*PHONE NUMBER VALIDATION */
-                    const PhoneNumberRegex=/^(?:\+234|234|0)?[789][01]\d{8}$/;
+                  const PhoneNumberRegex = /^(?:(?:\+234|234)|0)?[789][01]\d{8}$/;
                     if(!isFormData.PhoneNumber){
                         newErrors.PhoneNumber="PhoneNumber is Required";
                     }
-                    else if(!PhoneNumberRegex.test(isFormData.PhoneNumber)){
+                    else if(!PhoneNumberRegex.test(isFormData.PhoneNumber.trim())){
                         newErrors.PhoneNumber="Enter A valid Phone number"
                     }
 
@@ -69,7 +69,7 @@ const  validateForm=()=>{
 
                             const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
                     e.preventDefault();
-                        const isValid= validateForm()
+                        const isValid= validateForm();
                         if(!isValid){
                             toast.error("Please correct the errors in the form.");
                             return;
@@ -95,7 +95,6 @@ const  validateForm=()=>{
                                     [name]: value,
                                 }));
                                 };
-
 
 
   return (
@@ -128,7 +127,7 @@ const  validateForm=()=>{
 
                     {/* FORM DETAILS */}
                     <div className="w-full md:w-1/2">
-                            <div className='h-150 bg-blue-50 rounded-2xl  px-5 md:px-10 lg:px-20'>
+                            <div className='h-170 bg-blue-50 rounded-2xl  px-5 md:px-10 lg:px-20'>
                                 <h1 className="text-xl py-12 font-bold text-center">Send a Message</h1>                                        
                                     <form onSubmit={handleSubmit}>
                                             {/* FULLNAME */}
@@ -138,15 +137,16 @@ const  validateForm=()=>{
                                                 FullName:
                                             </label>
                                             <Input 
+                                                id="FullName"
                                                 type="text"
                                                 name="FullName"
-                                                placeholder='Frank Joe Joy'
-                                                required
-                                            className=''
+                                                placeholder='Frank Joe Joy'                                         
+                                                className=''
                                                 value={isFormData.FullName}
-                                                onChange={handleInputChange}/>
+                                                onChange={handleInputChange}
+                                                 required/>
 
-                                                  {errors.Message && (
+                                                  {errors.FullName && (
                                             <p className="text-red-500 text-sm mt-2">
                                             {errors.FullName}
                                             </p>)}
@@ -158,13 +158,14 @@ const  validateForm=()=>{
                                             PhoneNumber:
                                             </label>
                                             <Input
+                                                id="PhoneNumber"
                                                 type="tel"
                                                 name="PhoneNumber"
                                                 placeholder='+2349058500368'
-                                                required
                                                     value={isFormData.PhoneNumber}
-                                            onChange={handleInputChange}/>
-                                              {errors.Message && (
+                                            onChange={handleInputChange}
+                                                 required/>
+                                              {errors.PhoneNumber && (
                                             <p className="text-red-500 text-sm mt-2">
                                             {errors.PhoneNumber}
                                             </p>)}
@@ -176,22 +177,24 @@ const  validateForm=()=>{
                                             Message:
                                             </label>
                                             <textarea 
+                                            id="Message"
                                             name="Message"
                                             placeholder='Tell us what u want'
                                             value={isFormData.Message}
                                             onChange={handleInputChange}
                                             className='w-full rounded-2xl p-4 border-blue-500'
-                                            rows={5} cols={10}/>
+                                            rows={5} cols={10}
+                                             required/>
                                               {errors.Message && (
                                             <p className="text-red-500 text-sm mt-2">
                                             {errors.Message}
                                             </p>)}
                                         </div>
 
-                                       <div className='mt-5'>
+                                       <div className='mt-8'>
                                          <Button 
                                             type="submit"
-                                         variant="ghost"
+                                        //  variant="ghost"
                                          className="w-full bg-blue-700 text-white font-bold">
                                            <SendHorizontal/>
                                            <p>SEND</p>
