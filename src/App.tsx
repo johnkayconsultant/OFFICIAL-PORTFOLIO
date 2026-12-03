@@ -21,8 +21,12 @@ function App() {
       <Skill/>
     </main>
     <Footer/>
+   
     </div>
   )
 }
 
 export default App
+
+
+
