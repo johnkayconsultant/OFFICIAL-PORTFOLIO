@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react'
 import hero_image from "@/assets/hero_image.png";
 import {motion} from "framer-motion"
 import { Button } from '../components/ui/button';
-import {Link} from "react-router-dom";
+
 
 import { Download } from "lucide-react";
 
