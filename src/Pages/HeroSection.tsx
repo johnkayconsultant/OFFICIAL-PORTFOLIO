@@ -4,7 +4,7 @@ import hero_image from "@/assets/hero_image.png";
 import {motion} from "framer-motion"
 import { Button } from '../components/ui/button';
 import {Link} from "react-router-dom";
-import johnkay_Web_Developer_CV from "@/assets/johnkay_Web_Developer_CV.pdf";
+
 import { Download } from "lucide-react";
 
 const role=[
@@ -51,9 +51,11 @@ const HeroSection = () => {
                             <div className='flex md:flex-row gap-8 mt-5 items-center'>
                                 <div>
                             <a
-                                href={johnkay_Web_Developer_CV}
+                                href="johnkay_Web_Developer_CV"
                                 download="Johnkay-CV.pdf"
                                 className="inline-flex items-center gap-2 rounded-lg bg-blue-600 px-5 py-3 text-white hover:bg-blue-700 transition-colors"
+                                target="_blank"
+                                rel="noopener noreferrer"
                             >
                                 <Download size={18} />
                                 DOWNLOAD CV
