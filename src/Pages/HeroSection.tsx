@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
-import Hero from "@/assets/Hero.png";
+// import Hero from "@/assets/Hero.png";
+import hero_image from "@/assets/hero_image.png";
 import {motion} from "framer-motion"
 import { Button } from '../components/ui/button';
 import {Link} from "react-router-dom";
@@ -27,7 +28,7 @@ const HeroSection = () => {
                 <div className='flex items-center flex-col md:flex-row gap-10'>
                     {/* LEFT SIDE */}
                         <div className='w-full md:1/2'>
-                        <h2 className='mt-15 text-xl md:text-2xl lg:text-4xl font-extrabold text-blue-600'>HELLO I'AM JOHN</h2>
+                        <h2 className='mt-15 text-xl md:text-2xl lg:text-4xl font-extrabold text-blue-600'>HELLO I'AM JOHN TEMITOPE AKINYEMI</h2>
                         <h4 className='mt-4 text-sm md:text-2xl font-bold '>Building Modern Websites That Bring Ideas to Life.</h4>
                         <p className="mt-5">I'm a dedicated Web Developer focused on building modern, responsive, and visually engaging websites that deliver seamless user experiences. </p>
                         <p className='mt-5 mb-5'>I transform ideas into functional digital solutions, prioritizing performance, usability, and intuitive design to help businesses strengthen their online presence and achieve their goals.
@@ -75,7 +76,7 @@ const HeroSection = () => {
                     {/* RIGHT SIDE */}
                     <div className='w-full md:1/2'> 
                    <div className='mt-10 '>
-                     <img src={Hero} alt="hero" className="rounded-2xl mt-10 w-full h-auto"/>
+                     <img src={hero_image} alt="hero" className="rounded-full border-blue-500 mt-10 w-full"/>
                    </div>
                     </div>
                 

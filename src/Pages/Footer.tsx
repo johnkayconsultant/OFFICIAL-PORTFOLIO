@@ -30,7 +30,7 @@ const Footer = () => {
         <div className="p-5">
          <div className='inline-flex gap-2'>
            <img src={website_logo} alt="logo" className="w-15 h-12"/>
-          <span className='text-xl font-bold text-blue-500'>JOHNKAY WEB DEVELOPER</span>
+          <span className='text-xl font-extrabold text-black'>JOHNKAY PORTFOLIO</span>
          </div>
          <p className='mt-5'>Building modern, responsive and a user friendly web applications that helps businesses grows.</p>
         </div>

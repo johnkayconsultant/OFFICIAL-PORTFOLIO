@@ -30,7 +30,7 @@ const Header = () => {
     <motion.nav 
         initial={{y:-100}}
         animate={{y:0}}
-        transition={{delay:0.01}}
+        // transition={{delay:0.01}}
         className="fixed top-0 left-0 right-0 z-50 bg-amber-100 border-b py-2">
             
                 <div  className='flex items-center  bg-amber-100 justify-between gap-5 h-15 md:h-17 px-4 md:px-10 lg:px-20'>
@@ -40,7 +40,7 @@ const Header = () => {
                              <img src={website_logo} alt="weblogo" className='w-15 h-10 mt-2'/>
                         </div>
                          <div className="mt-3 font-extrabold text-sm md:text-xl" >
-                            <span>JOHNKAY WEB DEVELOPER</span>
+                            <span>JOHNKAY PORTFOLIO</span>
                          </div>
 
                        </div>
