@@ -64,12 +64,12 @@ const HeroSection = () => {
 
 
                                 <div>
-                                    <Link to="#contact">
+                                    <a href="#contact">
                                     
                                     <Button variant="ghost" className="bg-blue-500 text-white p-5 rounded-xl text-xl font-extrabold">
                                         HIRE ME
                                     </Button>
-                                    </Link>
+                                    </a>
                                 </div>
 
                             </div>
